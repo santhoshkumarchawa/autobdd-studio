@@ -1,0 +1,40 @@
+{
+  "name": "bdd-automation-code-generator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "AI/DOM-driven BDD Automation Code Generator & Flexible Converter for Playwright, Selenium, and UFT VBScript Hybrid Frameworks",
+  "scripts": {
+    "dev": "concurrently \"tsx server/index.ts\" \"vite\"",
+    "dev:server": "tsx server/index.ts",
+    "dev:client": "vite",
+    "build": "vite build && tsc --noEmit",
+    "start": "tsx server/index.ts",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "exceljs": "^4.4.0",
+    "express": "^4.21.1",
+    "jsdom": "^25.0.1",
+    "jszip": "^3.10.1",
+    "lucide-react": "^0.460.0",
+    "playwright-core": "^1.49.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "tsx": "^4.19.2",
+    "xpath": "^0.0.34"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.0",
+    "@types/jsdom": "^21.1.7",
+    "@types/node": "^20.17.6",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.0",
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.6"
+  }
+}
